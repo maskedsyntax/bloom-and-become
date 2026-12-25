@@ -50,6 +50,11 @@ zip -9 -r "$LOVE_FILE" . \
   -x "build/*" \
   -x "dist/*" \
   -x "*.app/*" \
+  -x "tools/*" \
+  -x "tests/*" \
+  -x "scripts/*" \
+  -x "assets/screenshots/*" \
+  -x "assets/sprites/logo*.png" \
   -x ".DS_Store" \
   -x "game.love" >/dev/null
 
